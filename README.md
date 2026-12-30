@@ -3,7 +3,7 @@
 An animated cutaway of an air-source heat pump in a house. It heats, cools and
 defrosts. The lesson is in English, German and Turkish.
 
-After GitHub Pages is on, run it here:
+Run it now:
 
 - English: <https://alibulentkoc.github.io/heat-pump/#en>
 - Deutsch: <https://alibulentkoc.github.io/heat-pump/#de>
